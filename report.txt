@@ -1,0 +1,93 @@
+РАЗМЕР НАБОРА ДАННЫХ
+(1500, 16)
+
+ТИПЫ ДАННЫХ
+Unnamed: 0                                         int64
+Country                                           object
+Region                                            object
+Year                                               int64
+Water Source Type                                 object
+Water Treatment Method                            object
+Cholera Cases per 100,000 people                   int64
+Typhoid Cases per 100,000 people                   int64
+Infant Mortality Rate (per 1,000 live births)    float64
+GDP per Capita (USD)                               int64
+Healthcare Access Index (0-100)                  float64
+Urbanization Rate (%)                            float64
+Sanitation Coverage (% of Population)            float64
+Rainfall (mm per year)                             int64
+Temperature (°C)                                 float64
+Population Density (people per km²)                int64
+dtype: object
+
+КОЛИЧЕСТВО ПРОПУСКОВ
+Unnamed: 0                                         0
+Country                                            0
+Region                                             0
+Year                                               0
+Water Source Type                                  0
+Water Treatment Method                           373
+Cholera Cases per 100,000 people                   0
+Typhoid Cases per 100,000 people                   0
+Infant Mortality Rate (per 1,000 live births)      0
+GDP per Capita (USD)                               0
+Healthcare Access Index (0-100)                    0
+Urbanization Rate (%)                              0
+Sanitation Coverage (% of Population)              0
+Rainfall (mm per year)                             0
+Temperature (°C)                                   0
+Population Density (people per km²)                0
+dtype: int64
+
+ОПИСАТЕЛЬНАЯ СТАТИСТИКА ЧИСЛОВЫХ СТОЛБЦОВ
+                                                среднее   медиана  стандартное отклонение
+Year                                            2011.97   2012.00                    7.22
+Cholera Cases per 100,000 people                  24.12     24.00                   14.34
+Typhoid Cases per 100,000 people                  49.36     49.00                   29.23
+Infant Mortality Rate (per 1,000 live births)     50.17     49.44                   28.31
+GDP per Capita (USD)                           50055.23  49681.00                28723.64
+Healthcare Access Index (0-100)                   49.86     49.88                   28.78
+Urbanization Rate (%)                             49.81     48.91                   22.62
+Sanitation Coverage (% of Population)             60.57     60.36                   23.18
+Rainfall (mm per year)                          1571.89   1544.00                  827.99
+Temperature (°C)                                  20.37     20.62                   11.69
+Population Density (people per km²)              499.81    503.00                  280.00
+
+ЧАСТОТЫ КАТЕГОРИАЛЬНЫХ ЗНАЧЕНИЙ
+
+Country
+Country
+Brazil        162
+Nigeria       155
+Pakistan      154
+Bangladesh    153
+India         153
+China         150
+Indonesia     149
+USA           147
+Mexico        141
+Ethiopia      136
+
+Region
+Region
+East       306
+Central    303
+West       302
+South      297
+North      292
+
+Water Source Type
+Water Source Type
+Spring    278
+Tap       268
+Lake      255
+Well      246
+River     234
+Pond      219
+
+Water Treatment Method
+Water Treatment Method
+Boiling         401
+NaN             373
+Chlorination    366
+Filtration      360
